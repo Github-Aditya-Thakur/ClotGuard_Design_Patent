@@ -68,3 +68,11 @@ Current Status of Application :
   <img src="./Status.png">
 </p>
 *ClotGuard – Advancing Safe Blood Transport Systems.*
+
+
+___________________________________________
+
+<p>
+  <img src="./CleanDesk - Single Wireless Solution">
+</p>
+*CleanDesk - Single Wireless Solution*
